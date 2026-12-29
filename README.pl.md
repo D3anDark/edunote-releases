@@ -91,6 +91,12 @@ w aplikacji i eksport do plików Markdown są w *Ustawieniach*.
 
 Aplikacja jest po polsku i po angielsku: wybiera język systemu, a gdy go nie zna, angielski.
 
+## Wsparcie
+
+Jeśli EduNote Ci pomaga, możesz wesprzeć jego rozwój przez [GitHub Sponsors](https://github.com/sponsors/D3anDark), jednorazowo
+albo co miesiąc. To preferowany sposób: GitHub nie pobiera prowizji od kont osobistych, więc dostaję 100% kwoty.
+Działa też [Ko-fi](https://ko-fi.com/DeanDark).
+
 ## Uwagi
 
 Znalazłeś błąd albo czegoś brakuje? Najlepiej [załóż zgłoszenie na GitHubie](https://github.com/D3anDark/edunote-releases/issues/new/choose):

@@ -89,6 +89,12 @@ Markdown files are in *Settings*.
 
 The app is in English and Polish: it follows your system language and falls back to English.
 
+## Support
+
+If EduNote helps you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/D3anDark), once or every
+month. It is the preferred way: GitHub takes no fee from personal accounts, so 100% of the amount reaches me.
+[Ko-fi](https://ko-fi.com/DeanDark) works too.
+
 ## Feedback
 
 Found a bug or missing something? Preferably [open an issue on GitHub](https://github.com/D3anDark/edunote-releases/issues/new/choose):
